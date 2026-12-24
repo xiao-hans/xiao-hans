@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">hanxiao — Small details. Deep systems.</title><desc id="desc">An independent maker's notebook about product design, native systems and intelligent tools.</desc>
+<defs>
+  <pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#293b32" opacity=".08"/></pattern>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v8" fill="none" stroke="#1c332a" stroke-width="1" opacity=".30"/></pattern>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="380" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="380" fill="#f7f3e8"/>
+<rect width="1200" height="380" fill="url(#grain)"/>
+<path d="M48 65H1152M48 329H1152" stroke="#1d332b" stroke-opacity=".30"/>
+<g font-family="Arial,sans-serif" fill="#20362d">
+  <text x="48" y="43" font-size="15" letter-spacing="3" font-weight="700">HANXIAO / OPEN WORKSHOP</text>
+  <text x="1152" y="43" text-anchor="end" font-size="14" letter-spacing="2">INDEPENDENT BUILDER &#183; VOL. 01</text>
+</g>
+<text x="45" y="173" font-family="Georgia,'Times New Roman',serif" font-size="124" font-weight="700" letter-spacing="-8" fill="#20362d">hanxiao<tspan fill="#d66a48">.</tspan></text>
+<text x="52" y="216" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="-.5" fill="#20362d">Small details. Deep systems.</text>
+<text x="53" y="253" font-family="Arial,sans-serif" font-size="20" fill="#52675c">Apps worth using, tools worth trusting.</text>
+<g transform="translate(53 280)" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.2">
+  <rect width="122" height="27" rx="13.5" fill="#20362d"/><text x="61" y="18" text-anchor="middle" fill="#f7f3e8">PRODUCTS</text>
+  <rect x="132" width="114" height="27" rx="13.5" fill="none" stroke="#71877b"/><text x="189" y="18" text-anchor="middle" fill="#20362d">SYSTEMS</text>
+  <rect x="256" width="139" height="27" rx="13.5" fill="none" stroke="#71877b"/><text x="325.5" y="18" text-anchor="middle" fill="#20362d">AGENT TOOLS</text>
+</g>
+<g transform="translate(700 78)">
+  <circle cx="293" cy="105" r="115" fill="#e5ab70" opacity=".55"/>
+  <circle cx="293" cy="105" r="115" fill="none" stroke="#20362d" stroke-width="1.5"/>
+  <path d="M150 135C210 52 279 30 381 86M165 167C233 82 314 57 428 102" stroke="#20362d" opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M49 103l174-62 182 56-177 65z" fill="#f7f3e8" stroke="#20362d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M49 103v21l179 62 177-65V97l-177 65z" fill="#8ea895" stroke="#20362d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M49 124l179 62v14L49 140z" fill="url(#hatch)" stroke="#20362d" stroke-width="1.5"/>
+  <path d="M84 79l138-49 145 45-140 49z" fill="#c7d8c7" stroke="#20362d" stroke-width="1.5"/>
+  <path d="M84 79v13l143 47 140-50V75l-140 49z" fill="#91ad98" stroke="#20362d" stroke-width="1.5"/>
+  <path d="M122 55l101-35 108 33-104 38z" fill="#20362d" stroke="#20362d" stroke-width="1.5"/>
+  <path d="M168 53l55-19 61 19-57 20z" fill="none" stroke="#f7f3e8" stroke-width="1.6"/>
+  <path d="M193 53h28l10-7 7 8h19" fill="none" stroke="#f7f3e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="224" cy="53" r="3.3" fill="#f3ab6c"/>
+  <path d="M228 187v28M405 122l25-8M49 140l-23 14" stroke="#20362d" stroke-opacity=".53" stroke-dasharray="3 5" stroke-width="1.5"/>
+  <g fill="#20362d" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.1" font-weight="700">
+    <text x="22" y="169">01</text><text x="22" y="187" font-size="10" fill="#52675c">NATIVE</text>
+    <text x="234" y="224">02</text><text x="234" y="240" font-size="10" fill="#52675c">SHARED</text>
+    <text x="431" y="114">03</text><text x="431" y="130" font-size="10" fill="#52675c">USER</text>
+  </g>
+</g>
+<g fill="#52675c" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.6"><text x="48" y="354">DESIGN / ENGINEERING / CRAFT</text><text x="1152" y="354" text-anchor="end">ALWAYS A WORK IN PROGRESS</text></g>
+</g><rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#cdd0bd" stroke-width="2"/>
+</svg>
