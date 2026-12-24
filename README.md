@@ -1,23 +1,18 @@
 <img src="assets/workshop-hero.svg" width="100%" alt="hanxiao — Small details. Deep systems." />
 
-<p align="center"><b>跨平台产品开发 · 移动端系统 · AI Agent 工具链</b><br/><sub>一边打磨用户触手可及的体验，一边探索支撑体验的底层系统。</sub></p>
+<p align="center"><b>跨平台产品开发 · 移动端系统 · AI Agent 工具链</b><br/><sub>一边打磨用户触手可及的体验，一边探索支撑体验的底层系统。</sub><br/><a href="https://github.com/xiao-hans?tab=repositories">All work ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/DengYing/releases">Latest releases ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/project-agents-md">Agent toolkit ↗</a></p>
 
-<p align="center"><a href="https://github.com/xiao-hans?tab=repositories">All work ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/DengYing/releases">Latest releases ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/project-agents-md">Agent toolkit ↗</a></p>
-
-<br/>
 
 ## ◇ &nbsp; Community favorites
 
-<sub>目前获得 Star 最多的自有公开仓库 · 2026.12.24 快照</sub>
+<sub>Star 排行 · 2026.12.24 &nbsp;·&nbsp; <a href="https://github.com/xiao-hans?tab=repositories&amp;sort=stargazers">最新排行 ↗</a></sub>
 
-**[dsh-qwen-connect](https://github.com/xiao-hans/dsh-qwen-connect)** &nbsp; <code>★ 4</code> &nbsp;·&nbsp; DeepSeek Harness 模型连接工具  
-**[dsh-rtk](https://github.com/xiao-hans/dsh-rtk)** &nbsp; <code>★ 3</code> &nbsp;·&nbsp; 终端输出压缩，降低上下文消耗  
-**[zcode-ai-connect](https://github.com/xiao-hans/zcode-ai-connect)** &nbsp; <code>★ 3</code> &nbsp;·&nbsp; 跨工具模型接入探索  
-**[pi-provider-qwenwork](https://github.com/xiao-hans/pi-provider-qwenwork)** &nbsp; <code>★ 2</code> &nbsp;·&nbsp; Pi 模型 Provider 扩展
-
-<sub><a href="https://github.com/xiao-hans?tab=repositories&amp;sort=stargazers">查看最新 Star 排行 ↗</a></sub>
-
-<br/>
+<p align="center">
+  <a href="https://github.com/xiao-hans/dsh-qwen-connect"><img src="assets/favorite-dsh-qwen-connect.svg" width="49%" alt="dsh-qwen-connect，4 Star，DeepSeek Harness 模型连接工具"/></a>
+  <a href="https://github.com/xiao-hans/dsh-rtk"><img src="assets/favorite-dsh-rtk.svg" width="49%" alt="dsh-rtk，3 Star，终端输出压缩"/></a><br/>
+  <a href="https://github.com/xiao-hans/zcode-ai-connect"><img src="assets/favorite-zcode-ai-connect.svg" width="49%" alt="zcode-ai-connect，3 Star，跨工具模型接入探索"/></a>
+  <a href="https://github.com/xiao-hans/pi-provider-qwenwork"><img src="assets/favorite-pi-provider-qwenwork.svg" width="49%" alt="pi-provider-qwenwork，2 Star，Pi Provider 扩展"/></a>
+</p>
 
 ## ◇ &nbsp; Selected work
 
@@ -33,7 +28,6 @@
 - **[弦栖 · Xianqi](https://github.com/xiao-hans/Xianqi)** — 跨平台音乐播放器，探索更自由的音乐库与播放体验。
 - **[喵啊记账 · Meow Ledger](https://github.com/xiao-hans/meow-ledger)** — 本地优先的自动记账 App。
 
-<br/>
 
 ## ◇ &nbsp; Workbench
 
