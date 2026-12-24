@@ -3,7 +3,7 @@
 <p align="center"><b>跨平台产品开发 · 移动端系统 · AI Agent 工具链</b><br/><sub>一边打磨用户触手可及的体验，一边探索支撑体验的底层系统。</sub><br/><a href="https://github.com/xiao-hans?tab=repositories">All work ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/DengYing/releases">Latest releases ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/project-agents-md">Agent toolkit ↗</a></p>
 
 
-## ◇ &nbsp; Community favorites
+## 01 / Community favorites
 
 <sub>Star 排行 · 2026.12.24 &nbsp;·&nbsp; <a href="https://github.com/xiao-hans?tab=repositories&amp;sort=stargazers">最新排行 ↗</a></sub>
 
@@ -14,7 +14,7 @@
   <a href="https://github.com/xiao-hans/pi-provider-qwenwork"><img src="assets/favorite-pi-provider-qwenwork.svg" width="49%" alt="pi-provider-qwenwork，2 Star，Pi Provider 扩展"/></a>
 </p>
 
-## ◇ &nbsp; Selected work
+## 02 / Selected work
 
 <sub>01—03 / 用软件解决日常问题，把跨平台架构落到真实产品里。</sub>
 
@@ -29,7 +29,7 @@
 - **[喵啊记账 · Meow Ledger](https://github.com/xiao-hans/meow-ledger)** — 本地优先的自动记账 App。
 
 
-## ◇ &nbsp; Workbench
+## 03 / Workbench
 
 <sub>不只用 AI 写代码，也在构建让 Agent 更好协作的工具。</sub>
 
