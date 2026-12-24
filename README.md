@@ -6,6 +6,19 @@
 
 <br/>
 
+## ◇ &nbsp; Community favorites
+
+<sub>目前获得 Star 最多的自有公开仓库 · 2026.12.24 快照</sub>
+
+**[dsh-qwen-connect](https://github.com/xiao-hans/dsh-qwen-connect)** &nbsp; <code>★ 4</code> &nbsp;·&nbsp; DeepSeek Harness 模型连接工具  
+**[dsh-rtk](https://github.com/xiao-hans/dsh-rtk)** &nbsp; <code>★ 3</code> &nbsp;·&nbsp; 终端输出压缩，降低上下文消耗  
+**[zcode-ai-connect](https://github.com/xiao-hans/zcode-ai-connect)** &nbsp; <code>★ 3</code> &nbsp;·&nbsp; 跨工具模型接入探索  
+**[pi-provider-qwenwork](https://github.com/xiao-hans/pi-provider-qwenwork)** &nbsp; <code>★ 2</code> &nbsp;·&nbsp; Pi 模型 Provider 扩展
+
+<sub><a href="https://github.com/xiao-hans?tab=repositories&amp;sort=stargazers">查看最新 Star 排行 ↗</a></sub>
+
+<br/>
+
 ## ◇ &nbsp; Selected work
 
 <sub>01—03 / 用软件解决日常问题，把跨平台架构落到真实产品里。</sub>
@@ -30,7 +43,7 @@
 **[handoff-verdict](https://github.com/xiao-hans/handoff-verdict)** · 多 Agent 的可靠交接  
 **[pi-hermes-memory-bridge](https://github.com/xiao-hans/pi-hermes-memory-bridge)** · 跨工具共用记忆  
 **[cross-agent-session-mcp](https://github.com/xiao-hans/cross-agent-session-mcp)** · 跨 Agent 会话检索  
-**[dsh-rtk](https://github.com/xiao-hans/dsh-rtk)** · 精简终端输出
+**[dsh-router](https://github.com/xiao-hans/dsh-router)** · 面向 DeepSeek Harness 的任务与行为路由
 
 ---
 
