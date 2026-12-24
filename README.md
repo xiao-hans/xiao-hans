@@ -1,40 +1,37 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Hanxiao — Build for people. Think in systems." width="960" /></p>
+<img src="assets/workshop-hero.svg" width="100%" alt="hanxiao — Small details. Deep systems." />
 
-## About / 关于我
+<p align="center"><b>跨平台产品开发 · 移动端系统 · AI Agent 工具链</b><br/><sub>一边打磨用户触手可及的体验，一边探索支撑体验的底层系统。</sub></p>
 
-专注于**跨平台客户端、移动端系统能力与 AI Agent 工程化**。喜欢从底层机制理解问题，再用清晰的架构把复杂能力变成真正可用的产品。
+<p align="center"><a href="https://github.com/xiao-hans?tab=repositories">All work ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/DengYing/releases">Latest releases ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xiao-hans/project-agents-md">Agent toolkit ↗</a></p>
 
-I build cross-platform applications and developer tools, with an interest in native system integration, modular architecture and reliable agent workflows.
+<br/>
 
-`Kotlin` · `Kotlin Multiplatform` · `Compose Multiplatform` · `Android` · `OpenHarmony` · `TypeScript` · `Python`
+## ◇ &nbsp; Selected work
 
-<br />
+<sub>01—03 / 用软件解决日常问题，把跨平台架构落到真实产品里。</sub>
 
-## 01 / Selected products · 产品作品
+<p align="center">
+  <a href="https://github.com/xiao-hans/DengYing"><img src="assets/work-dengying.svg" width="32%" alt="灯影 DengYing — local video player"/></a>
+  <a href="https://github.com/xiao-hans/Xianqi"><img src="assets/work-xianqi.svg" width="32%" alt="弦栖 Xianqi — cross-platform music player"/></a>
+  <a href="https://github.com/xiao-hans/meow-ledger"><img src="assets/work-meow-ledger.svg" width="32%" alt="喵啊记账 Meow Ledger — local-first bookkeeping"/></a>
+</p>
 
-| Project | What it does |
-| :--- | :--- |
-| 🎬 **[灯影 · DengYing](https://github.com/xiao-hans/DengYing)** | 无广告、无账号、无埋点的本地影视播放器；探索 Android、iOS、HarmonyOS 三端共享架构。 [Releases →](https://github.com/xiao-hans/DengYing/releases) |
-| 🎧 **[弦栖 · Xianqi](https://github.com/xiao-hans/Xianqi)** | 独立的跨平台音乐播放器项目，关注音乐库管理、播放体验与可扩展音源架构。 |
-| 🐈 **[喵啊记账 · Meow Ledger](https://github.com/xiao-hans/meow-ledger)** | 本地优先的自动记账 App，关注账单入账、预算统计、资产与多账本协作。 |
+- **[灯影 · DengYing](https://github.com/xiao-hans/DengYing)** — 无广告、无账号的本地影视播放器。 [下载版本 ↗](https://github.com/xiao-hans/DengYing/releases)
+- **[弦栖 · Xianqi](https://github.com/xiao-hans/Xianqi)** — 跨平台音乐播放器，探索更自由的音乐库与播放体验。
+- **[喵啊记账 · Meow Ledger](https://github.com/xiao-hans/meow-ledger)** — 本地优先的自动记账 App。
 
-## 02 / Agent engineering · 开发者工具
+<br/>
 
-| Project | Focus |
-| :--- | :--- |
-| **[project-agents-md](https://github.com/xiao-hans/project-agents-md)** | 项目规则与 Skills 的标准化、可移植初始化。 |
-| **[handoff-verdict](https://github.com/xiao-hans/handoff-verdict)** | 多 Agent 的任务状态判定、事件投递与可靠交接。 |
-| **[pi-hermes-memory-bridge](https://github.com/xiao-hans/pi-hermes-memory-bridge)** | 让不同 Agent 通过 MCP 共用一份记忆，而不是维护多套孤立数据。 |
-| **[cross-agent-session-mcp](https://github.com/xiao-hans/cross-agent-session-mcp)** | 跨 Agent 会话检索与只读访问边界。 |
-| **[dsh-rtk](https://github.com/xiao-hans/dsh-rtk)** | 面向 DeepSeek Harness 的终端输出压缩工具。 |
+## ◇ &nbsp; Workbench
 
-## 03 / Engineering philosophy · 工程理念
+<sub>不只用 AI 写代码，也在构建让 Agent 更好协作的工具。</sub>
 
-- **Design for change** — 清晰的模块职责、接口契约和可替换实现。
-- **Shared core, native capabilities** — 共享业务逻辑与 UI，尊重各平台的系统边界。
-- **Evidence over assumptions** — 让测试、真机验证与可追溯交付证明结果。
-- **Agents as collaborators** — 按调研、设计、实现和验证分工，让 AI 成为可控的工程协作者。
+**[project-agents-md](https://github.com/xiao-hans/project-agents-md)** · 项目规则与 Skills 初始化  
+**[handoff-verdict](https://github.com/xiao-hans/handoff-verdict)** · 多 Agent 的可靠交接  
+**[pi-hermes-memory-bridge](https://github.com/xiao-hans/pi-hermes-memory-bridge)** · 跨工具共用记忆  
+**[cross-agent-session-mcp](https://github.com/xiao-hans/cross-agent-session-mcp)** · 跨 Agent 会话检索  
+**[dsh-rtk](https://github.com/xiao-hans/dsh-rtk)** · 精简终端输出
 
 ---
 
-<p align="center"><sub>Keep learning. Build things that work. · <a href="https://github.com/xiao-hans?tab=repositories">Explore all repositories →</a></sub></p>
+<p align="center"><sub><b>Kotlin</b> · KMP / Compose · Android / OpenHarmony · TypeScript · Python</sub><br/><sub>Learn the system. Design the boundary. Ship the result.</sub></p>
